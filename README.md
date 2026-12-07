@@ -3,7 +3,7 @@
 <h1 align="center">✨ Hi, I'm Brianna! ✨</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=E75480&center=true&vCenter=true&width=480&lines=Computer+Forensics+%26+Security+student+%F0%9F%92%97;I+make+games+and+apps+%F0%9F%8E%AE;Looking+for+graduate+roles+%E2%9C%A8" alt="Typing animation: Computer Forensics and Security graduate, I make apps, games and websites, looking for graduate roles" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=E75480&center=true&vCenter=true&width=480&lines=Computer+Forensics+%26+Security+graduate+%F0%9F%92%97;I+make+games+and+apps+%F0%9F%8E%AE;Looking+for+graduate+roles+%E2%9C%A8" alt="Typing animation: Computer Forensics and Security graduate, I make apps, games and websites, looking for graduate roles" />
 </p>
 
 <p align="center">
