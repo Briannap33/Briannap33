@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="(https://media1.tenor.com/m/pfAx66xSaSEAAAAC/kirby-transparent.gif)" width="140" alt="Kirby gif" />
+  <img src="(https://media.tenor.com/pfAx66xSaSEAAAAj/kirby-transparent.gif)" width="140" alt="Kirby gif" />
 </p>
 
 
