@@ -26,10 +26,13 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-E75480?style=for-the-badge&logo=javascript&logoColor=white)
 ![Lua](https://img.shields.io/badge/Lua-E75480?style=for-the-badge&logo=lua&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-E75480?style=for-the-badge&logo=git&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-E75480?style=for-the-badge&logo=typescript&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-E75480?style=for-the-badge&logo=amazonaws&logoColor=white)
 
 ## 💖 Favourite projects
 
 - 🎮 **[Cipher Quest](https://github.com/Briannap33/Cipher-Quest-FYP-)**: my final year game, with logins and challenges
+- ☁️ **[Serverless Movie Cast API](https://github.com/Briannap33/serverless-assignment)**: serverless AWS API with Cognito login, built with CDK and TypeScript
 - 💇 **[SalonFinderApp](https://github.com/Briannap33/SalonFinderApp)**: Android app to save salons on a map
 - 📚 **[ExamViewerDM](https://github.com/Briannap33/ExamViewerDM)**: filter past exam questions by topic
 
