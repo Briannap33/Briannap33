@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="(https://tenor.com/en-GB/view/kirby-transparent-wave-gif-11957111898946824481)" width="140" alt="Kirby gif" />
+  <img src="(https://media1.tenor.com/m/pfAx66xSaSEAAAAC/kirby-transparent.gif)" width="140" alt="Kirby gif" />
 </p>
 
 
@@ -34,8 +34,7 @@
 - 📚 **[ExamViewerDM](https://github.com/Briannap33/ExamViewerDM)**: filter past exam questions by topic
 
 <p align="center">
-  <img src="(https://tenor.com/en-GB/view/kirby-gif-7767628427549824749)" width="140" alt="Kirby gif" />
+  <img src="(https://media1.tenor.com/m/a8wo5nNVVu0AAAAC/kirby.gif)" width="140" alt="Kirby gif" />
 </p>
--->
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=FFB6D9&height=100&section=footer" width="100%" alt="" />
