@@ -3,11 +3,11 @@
 <h1 align="center">✨ Hi, I'm Brianna! ✨</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=E75480&center=true&vCenter=true&width=480&lines=Computer+Forensics+%26+Security+student+%F0%9F%92%97;I+make+games+and+apps+%F0%9F%8E%AE;Looking+for+graduate+roles+%E2%9C%A8" alt="Typing animation: Computer Forensics and Security student, I make games and apps, looking for graduate roles" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=E75480&center=true&vCenter=true&width=480&lines=Computer+Forensics+%26+Security+student+%F0%9F%92%97;I+make+games+and+apps+%F0%9F%8E%AE;Looking+for+graduate+roles+%E2%9C%A8" alt="Typing animation: Computer Forensics and Security graduate, I make apps, games and websites, looking for graduate roles" />
 </p>
 
 <p align="center">
-  <img src="(https://media.tenor.com/pfAx66xSaSEAAAAj/kirby-transparent.gif)" width="140" alt="Kirby gif" />
+  <img src="https://media.tenor.com/pfAx66xSaSEAAAAj/kirby-transparent.gif" width="140" alt="Kirby gif" />
 </p>
 
 
@@ -34,7 +34,7 @@
 - 📚 **[ExamViewerDM](https://github.com/Briannap33/ExamViewerDM)**: filter past exam questions by topic
 
 <p align="center">
-  <img src="(https://media1.tenor.com/m/a8wo5nNVVu0AAAAC/kirby.gif)" width="140" alt="Kirby gif" />
+  <img src="https://media1.tenor.com/m/a8wo5nNVVu0AAAAC/kirby.gif" width="140" alt="Kirby gif" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=FFB6D9&height=100&section=footer" width="100%" alt="" />
